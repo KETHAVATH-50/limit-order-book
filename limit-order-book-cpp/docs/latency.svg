@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="333" viewBox="0 0 960 333" role="img" aria-labelledby="title description"><title id="title">Time per command in nanoseconds</title><desc id="description">One million decoded commands per engine. Lower values indicate faster processing.</desc>
+<rect width="100%" height="100%" fill="#F6F9FB"/>
+<g font-family="Arial, Liberation Sans, sans-serif" font-size="17" fill="#152F47">
+<text x="30.00" y="39.00" text-anchor="start" font-size="24" font-weight="700" fill="#152F47">Time per command in nanoseconds</text>
+<text x="30.00" y="67.00" text-anchor="start" font-size="17" font-weight="400" fill="#52697B">One million decoded commands per engine</text>
+<rect x="584.00" y="29.00" width="17.00" height="13.00" rx="2" fill="#4664A4"/>
+<text x="610.00" y="42.00" text-anchor="start" font-size="17" font-weight="700" fill="#4664A4">Map and list</text>
+<rect x="767.00" y="29.00" width="17.00" height="13.00" rx="2" fill="#007C74"/>
+<text x="793.00" y="42.00" text-anchor="start" font-size="17" font-weight="700" fill="#007C74">Flat storage</text>
+<path d="M113.00 90.00 L113.00 284.00" fill="none" stroke="#D7E2E8" stroke-width="1"/>
+<text x="113.00" y="310.00" text-anchor="middle" font-size="15" font-weight="400" fill="#52697B">0</text>
+<path d="M291.50 90.00 L291.50 284.00" fill="none" stroke="#D7E2E8" stroke-width="1"/>
+<text x="291.50" y="310.00" text-anchor="middle" font-size="15" font-weight="400" fill="#52697B">500</text>
+<path d="M470.00 90.00 L470.00 284.00" fill="none" stroke="#D7E2E8" stroke-width="1"/>
+<text x="470.00" y="310.00" text-anchor="middle" font-size="15" font-weight="400" fill="#52697B">1,000</text>
+<path d="M648.50 90.00 L648.50 284.00" fill="none" stroke="#D7E2E8" stroke-width="1"/>
+<text x="648.50" y="310.00" text-anchor="middle" font-size="15" font-weight="400" fill="#52697B">1,500</text>
+<path d="M827.00 90.00 L827.00 284.00" fill="none" stroke="#D7E2E8" stroke-width="1"/>
+<text x="827.00" y="310.00" text-anchor="middle" font-size="15" font-weight="400" fill="#52697B">2,000</text>
+<text x="30.00" y="125.00" text-anchor="start" font-size="18" font-weight="700" fill="#152F47">p50</text>
+<rect x="113.00" y="99.00" width="32.13" height="16.00" rx="2" fill="#4664A4"/>
+<text x="155.13" y="113.00" text-anchor="start" font-size="17" font-weight="700" fill="#4664A4">90</text>
+<rect x="113.00" y="124.00" width="14.28" height="16.00" rx="2" fill="#007C74"/>
+<text x="137.28" y="138.00" text-anchor="start" font-size="17" font-weight="700" fill="#007C74">40</text>
+<text x="30.00" y="192.00" text-anchor="start" font-size="18" font-weight="700" fill="#152F47">p99</text>
+<rect x="113.00" y="166.00" width="361.28" height="16.00" rx="2" fill="#4664A4"/>
+<text x="484.28" y="180.00" text-anchor="start" font-size="17" font-weight="700" fill="#4664A4">1,012</text>
+<rect x="113.00" y="191.00" width="132.09" height="16.00" rx="2" fill="#007C74"/>
+<text x="255.09" y="205.00" text-anchor="start" font-size="17" font-weight="700" fill="#007C74">370</text>
+<text x="30.00" y="259.00" text-anchor="start" font-size="18" font-weight="700" fill="#152F47">p99.9</text>
+<rect x="113.00" y="233.00" width="704.36" height="16.00" rx="2" fill="#4664A4"/>
+<text x="827.36" y="247.00" text-anchor="start" font-size="17" font-weight="700" fill="#4664A4">1,973</text>
+<rect x="113.00" y="258.00" width="189.57" height="16.00" rx="2" fill="#007C74"/>
+<text x="312.57" y="272.00" text-anchor="start" font-size="17" font-weight="700" fill="#007C74">531</text>
+</g></svg>

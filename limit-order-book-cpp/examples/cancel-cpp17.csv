@@ -1,0 +1,5 @@
+starting_depth,method,samples,p50_ns,p99_ns,cancels_per_second
+16,scan,320,50,90,5.22645e+06
+16,indexed,320,60,90,1.05353e+07
+4096,scan,81920,1553,5000,511880
+4096,indexed,81920,70,110,8.45138e+06
